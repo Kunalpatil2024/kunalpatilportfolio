@@ -19,7 +19,7 @@ export default function Projects() {
             className={`rounded-full border px-4 py-2 text-sm transition ${cat === c ? 'border-neon bg-neon text-ink font-semibold' : 'border-white/15 text-white/75 hover:border-violet hover:text-white'}`}>{c}</button>
         ))}
       </div>
-      <motion.div layout className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <motion.div layout className="mt-8 grid gap-6 sm:grid-cols-2">
         <AnimatePresence mode="popLayout">
           {shown.map(p => {
             const t = thumbFor(p)
