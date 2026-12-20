@@ -2,10 +2,10 @@
 export const site = {
   // YouTube/Vimeo URL, a direct .mp4 URL, or a local file such as "/videos/showreel.mp4"
   showreel: {
-    url: '/videos/raj-shamani-promo.mp4',
-    thumbnail: '',
-    title: 'Raj Shamani | Promotional Reel',
-    description: 'A creator-led promotional edit featuring Raj Shamani.',
+    url: '/videos/podcast-1.mp4',
+    thumbnail: '/videos/podcast-1.jpg',
+    title: 'Podcast Edit - Episode 1',
+    description: 'A polished podcast edit with engaging pacing and clean visual storytelling.',
   },
   email: 'kunalyt974@gmail.com',
   socials: { Instagram: '', YouTube: '', LinkedIn: '' }, // paste full links
