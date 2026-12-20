@@ -68,7 +68,7 @@ function Showreel() {
   return (
     <section id="showreel" className="mx-auto max-w-6xl px-5 py-16">
       <div className="grid items-center gap-8 rounded-3xl border border-white/10 bg-panel/70 p-6 md:grid-cols-[1fr_2fr] md:p-10">
-        <div><h2 className="font-hand text-4xl">My showreel</h2><p className="mt-3 text-white/70">A collection of my best video editing work.</p></div>
+        <div><h2 className="font-hand text-4xl">{site.showreel.title}</h2><p className="mt-3 text-white/70">{site.showreel.description}</p></div>
         {play ? <VideoPlayer url={site.showreel.url} poster={t} /> : (
           <button onClick={() => setPlay(true)} aria-label="Play showreel" className="group relative aspect-video overflow-hidden rounded-2xl bg-gradient-to-br from-violet via-navy to-ink">
             {t && <img src={t} alt="" loading="lazy" className="h-full w-full object-cover" />}
@@ -83,9 +83,8 @@ function About() {
   return (
     <section id="about" className="mx-auto max-w-6xl px-5 py-16">
       <div className="grid items-center gap-10 md:grid-cols-[1fr_1.4fr]">
-        <div className="relative mx-auto grid aspect-square w-full max-w-sm -rotate-3 place-items-center rounded-3xl bg-neon p-6 text-ink">
-          {/* Replace with: <img src="/profile.jpg" alt="Kunal Patil" className="h-full w-full rounded-2xl object-cover" /> */}
-          <div className="text-center"><Scissors className="mx-auto" size={56} /><p className="mt-3 font-hand text-2xl">Add your photo<br />public/profile.jpg</p></div>
+        <div className="relative mx-auto aspect-[4/5] w-full max-w-sm -rotate-3 overflow-hidden rounded-3xl border-4 border-neon shadow-[0_0_40px_#7c3aed55]">
+          <img src="/profile.jpg" alt="Portrait of Kunal Patil" className="h-full w-full object-cover" />
         </div>
         <div>
           <h2 className="font-hand text-4xl">A little about me</h2>

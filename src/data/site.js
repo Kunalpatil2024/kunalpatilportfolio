@@ -1,7 +1,12 @@
 // Edit this file to change your showreel, contact links and skills.
 export const site = {
   // YouTube/Vimeo URL, a direct .mp4 URL, or a local file such as "/videos/showreel.mp4"
-  showreel: { url: '/videos/raj-shamani-promo.mp4', thumbnail: '' },
+  showreel: {
+    url: '/videos/raj-shamani-promo.mp4',
+    thumbnail: '',
+    title: 'Raj Shamani | Promotional Reel',
+    description: 'A creator-led promotional edit featuring Raj Shamani.',
+  },
   email: 'kunalyt974@gmail.com',
   socials: { Instagram: '', YouTube: '', LinkedIn: '' }, // paste full links
   location: 'India',
@@ -14,4 +19,4 @@ export const site = {
     { name: 'AI Video Tools', short: 'AI', color: '#c6ff1a' },
   ],
 }
-export const categories = ['Podcast Editing','Creator-Led Content','D2C Advertisements','UGC Advertisements','AI Advertisements','Cinematic Product Videos','Social Media Reels']
+export const categories = ['Podcast Editing','AI Advertisements']
