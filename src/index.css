@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply bg-ink text-white font-sans antialiased;background-image:radial-gradient(ellipse at 15% 0%,#2a1065 0,transparent 45%),radial-gradient(ellipse at 90% 40%,#0d1a4a 0,transparent 50%)}
+:focus-visible{outline:3px solid #c6ff1a;outline-offset:3px}
+.btn{@apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-semibold transition duration-200}
+.btn-neon{@apply bg-neon text-ink hover:shadow-[0_0_28px_#c6ff1a88] hover:-translate-y-0.5}
+.btn-line{@apply border border-violet/70 text-white hover:bg-violet/20 hover:-translate-y-0.5}
+.scribble{text-decoration:underline;text-decoration-color:#c6ff1a;text-decoration-thickness:6px;text-underline-offset:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
