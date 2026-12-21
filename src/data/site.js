@@ -19,4 +19,4 @@ export const site = {
     { name: 'AI Video Tools', short: 'AI', color: '#c6ff1a' },
   ],
 }
-export const categories = ['Podcast Editing','AI Advertisements']
+export const categories = ['Social Media Reels','Podcast Editing','AI Advertisements']
