@@ -2,8 +2,8 @@
 export const site = {
   // YouTube/Vimeo URL, a direct .mp4 URL, or a local file such as "/videos/showreel.mp4"
   showreel: {
-    url: '/videos/talking-head-editing.mp4',
-    thumbnail: '/videos/talking-head-editing.jpg',
+    url: '/videos/Video-55722.mp4',
+    thumbnail: '/videos/Video-55722.jpg',
     title: 'Talking Head Editing',
     description: 'A 27-second vertical before-and-after edit with motion graphics and captions.',
   },
