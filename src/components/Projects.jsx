@@ -27,7 +27,7 @@ export default function Projects() {
               <motion.article layout key={p.title} initial={{ opacity: 0, scale: .95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .95 }}
                 className="group overflow-hidden rounded-3xl border border-white/10 bg-panel transition hover:-translate-y-1 hover:border-violet hover:shadow-[0_0_40px_#7c3aed55]">
                 <button onClick={() => setOpen(p)} className="relative block aspect-video w-full overflow-hidden bg-gradient-to-br from-violet to-navy text-left" aria-label={`Play ${p.title}`}>
-                  {t && <img src={t} alt="" loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
+                  {t && <img src={t} alt={p.thumbnailAlt || `Thumbnail for ${p.title}`} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />}
                   <span className="absolute inset-0 grid place-items-center bg-black/20"><span className="grid h-14 w-14 place-items-center rounded-full bg-neon text-ink transition group-hover:scale-110"><Play fill="currentColor" size={22} /></span></span>
                   {p.featured && <span className="absolute left-3 top-3 rounded-full bg-black/60 px-3 py-1 text-xs text-neon">Featured</span>}
                 </button>
