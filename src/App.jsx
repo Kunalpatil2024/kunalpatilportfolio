@@ -71,7 +71,7 @@ function Showreel() {
         <div><h2 className="font-hand text-4xl">{site.showreel.title}</h2><p className="mt-3 text-white/70">{site.showreel.description}</p></div>
         {play ? <VideoPlayer url={site.showreel.url} poster={t} /> : (
           <button onClick={() => setPlay(true)} aria-label="Play showreel" className="group relative aspect-video overflow-hidden rounded-2xl bg-gradient-to-br from-violet via-navy to-ink">
-            {t && <img src={t} alt="Before-and-after layout showing a talking-head edit before and after motion-graphics treatment" loading="eager" fetchPriority="high" className="h-full w-full object-contain" />}
+            {t && <img src={t} alt="Before-and-after layout showing an edited talking-head short with motion graphics and captions" loading="eager" fetchPriority="high" className="h-full w-full object-contain" />}
             <span className="absolute inset-0 grid place-items-center"><span className="grid h-20 w-20 place-items-center rounded-full bg-neon text-ink transition group-hover:scale-110 group-hover:shadow-[0_0_40px_#c6ff1a99]"><Play size={30} fill="currentColor" /></span></span>
           </button>)}
       </div>
