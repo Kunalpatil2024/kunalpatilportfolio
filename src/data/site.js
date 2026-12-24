@@ -2,13 +2,17 @@
 export const site = {
   // YouTube/Vimeo URL, a direct .mp4 URL, or a local file such as "/videos/showreel.mp4"
   showreel: {
-    url: '/videos/podcast-1.mp4',
-    thumbnail: '/videos/podcast-1.jpg',
-    title: 'Podcast Edit - Episode 1',
-    description: 'A polished podcast edit with engaging pacing and clean visual storytelling.',
+    url: '/videos/creator-showreel.mp4',
+    thumbnail: '/videos/creator-showreel.jpg',
+    title: 'Creator Editing Reel',
+    description: 'A 40-second vertical reel featuring creator-led editing, captions and motion-graphic overlays.',
   },
   email: 'kunalyt974@gmail.com',
-  socials: { Instagram: '', YouTube: '', LinkedIn: '' }, // paste full links
+  socials: {
+    Instagram: '',
+    YouTube: 'https://www.youtube.com/@thekunalOG20',
+    LinkedIn: 'https://www.linkedin.com/in/kunalpatill',
+  },
   location: 'India',
   skills: [
     { name: 'DaVinci Resolve', short: 'Dv', color: '#38bdf8' },
@@ -19,4 +23,11 @@ export const site = {
     { name: 'AI Video Tools', short: 'AI', color: '#c6ff1a' },
   ],
 }
-export const categories = ['Social Media Reels','Podcast Editing','AI Advertisements']
+export const categories = [
+  'Social Media Reels',
+  'Podcast Editing',
+  'AI Advertisements',
+  'Before / After',
+  'Motion Graphics / Explainers',
+  'Thumbnails',
+]

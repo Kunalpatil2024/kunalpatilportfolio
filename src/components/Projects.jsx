@@ -35,6 +35,7 @@ export default function Projects() {
                   <p className="text-sm text-neon">{p.category}</p>
                   <h3 className="mt-1 text-lg font-semibold">{p.title}</h3>
                   <p className="mt-2 text-sm text-white/65">{p.description}</p>
+                  {p.pipeline?.length > 0 && <div className="mt-3 space-y-1 border-l-2 border-neon/60 pl-3 text-xs text-white/55">{p.pipeline.map(note => <p key={note}>{note}</p>)}</div>}
                   <div className="mt-4 flex items-center justify-between">
                     <span className="text-xs text-white/45">{(p.software || []).join(', ')}</span>
                     <button onClick={() => setOpen(p)} className="inline-flex items-center gap-1 text-sm font-medium text-neon hover:underline">Watch project <ArrowUpRight size={16} /></button>

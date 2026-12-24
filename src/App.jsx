@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
-import { Play, ArrowDownRight, Mail, MapPin, Instagram, Youtube, Linkedin, Menu, X, Clapperboard, Lightbulb, Eye, Target, Scissors } from 'lucide-react'
+import { Play, ArrowDownRight, Mail, MapPin, Instagram, Youtube, Linkedin, Menu, X, Clapperboard, Lightbulb, Eye, Target, Copy } from 'lucide-react'
 import { site } from './data/site'
 import Projects from './components/Projects'
 import Admin from './components/Admin'
@@ -71,7 +71,7 @@ function Showreel() {
         <div><h2 className="font-hand text-4xl">{site.showreel.title}</h2><p className="mt-3 text-white/70">{site.showreel.description}</p></div>
         {play ? <VideoPlayer url={site.showreel.url} poster={t} /> : (
           <button onClick={() => setPlay(true)} aria-label="Play showreel" className="group relative aspect-video overflow-hidden rounded-2xl bg-gradient-to-br from-violet via-navy to-ink">
-            {t && <img src={t} alt="" loading="lazy" className="h-full w-full object-cover" />}
+            {t && <img src={t} alt="Kunal Patil presenting editing tips with animated callout graphics" loading="eager" fetchPriority="high" className="h-full w-full object-contain" />}
             <span className="absolute inset-0 grid place-items-center"><span className="grid h-20 w-20 place-items-center rounded-full bg-neon text-ink transition group-hover:scale-110 group-hover:shadow-[0_0_40px_#c6ff1a99]"><Play size={30} fill="currentColor" /></span></span>
           </button>)}
       </div>
@@ -128,7 +128,16 @@ function Why() {
 }
 
 function Contact() {
+  const [copyStatus, setCopyStatus] = useState('')
   const soc = [['Instagram', Instagram], ['YouTube', Youtube], ['LinkedIn', Linkedin]].filter(([n]) => site.socials[n])
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(site.email)
+      setCopyStatus('Email copied.')
+    } catch {
+      setCopyStatus('Could not copy automatically. Copy the email shown above.')
+    }
+  }
   return (
     <section id="contact" className="mx-auto max-w-6xl px-5 py-20">
       <div className="rounded-3xl bg-gradient-to-br from-violet/40 to-panel p-8 md:p-14">
@@ -140,9 +149,11 @@ function Contact() {
         </div>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           {site.email && <a href={`mailto:${site.email}?subject=Video%20editing%20project`} className="btn btn-neon"><Mail size={18} /> Contact me</a>}
+          {site.email && <button type="button" onClick={copyEmail} className="btn btn-line"><Copy size={18} /> Copy email</button>}
           {soc.map(([n, I]) => <a key={n} href={site.socials[n]} target="_blank" rel="noopener noreferrer" aria-label={n} className="grid h-12 w-12 place-items-center rounded-full border border-white/25 transition hover:border-neon hover:text-neon"><I size={20} /></a>)}
           {!site.email && <p className="text-sm text-white/60">Add your email in src/data/site.js to show the contact button.</p>}
         </div>
+        {copyStatus && <p role="status" className="mt-3 text-sm text-neon">{copyStatus}</p>}
       </div>
       <p className="mt-10 text-center text-sm text-white/40">© {new Date().getFullYear()} Kunal Patil</p>
     </section>
