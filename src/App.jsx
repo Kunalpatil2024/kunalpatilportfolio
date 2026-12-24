@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
-import { Play, ArrowDownRight, Mail, MapPin, Instagram, Youtube, Linkedin, Menu, X, Clapperboard, Lightbulb, Eye, Target, Copy } from 'lucide-react'
+import { Play, ArrowDownRight, Mail, MapPin, Phone, Instagram, Youtube, Linkedin, Menu, X, Clapperboard, Lightbulb, Eye, Target, Copy } from 'lucide-react'
 import { site } from './data/site'
 import Projects from './components/Projects'
 import Admin from './components/Admin'
@@ -146,9 +146,11 @@ function Contact() {
           <p className="font-semibold text-xl md:col-span-2">Kunal Patil</p>
           <p className="flex items-center gap-2"><MapPin className="text-neon" size={18} /> {site.location}</p>
           {site.email && <p className="flex items-center gap-2"><Mail className="text-neon" size={18} /> {site.email}</p>}
+          {site.phone && <p className="flex items-center gap-2"><Phone className="text-neon" size={18} /> {site.phone}</p>}
         </div>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           {site.email && <a href={`mailto:${site.email}?subject=Video%20editing%20project`} className="btn btn-neon"><Mail size={18} /> Contact me</a>}
+          {site.phone && <a href={`tel:${site.phone}`} className="btn btn-line"><Phone size={18} /> Call now</a>}
           {site.email && <button type="button" onClick={copyEmail} className="btn btn-line"><Copy size={18} /> Copy email</button>}
           {soc.map(([n, I]) => <a key={n} href={site.socials[n]} target="_blank" rel="noopener noreferrer" aria-label={n} className="grid h-12 w-12 place-items-center rounded-full border border-white/25 transition hover:border-neon hover:text-neon"><I size={20} /></a>)}
           {!site.email && <p className="text-sm text-white/60">Add your email in src/data/site.js to show the contact button.</p>}

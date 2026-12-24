@@ -8,6 +8,7 @@ export const site = {
     description: 'A 27-second vertical before-and-after edit with motion graphics and captions.',
   },
   email: 'kunalyt974@gmail.com',
+  phone: '8483885043',
   socials: {
     Instagram: '',
     YouTube: 'https://www.youtube.com/@thekunalOG20',
